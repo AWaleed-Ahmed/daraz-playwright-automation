@@ -1,0 +1,20 @@
+{
+  "name": "daraz-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end UI automation for Daraz.pk using the Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "e2e", "pom", "daraz"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
